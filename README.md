@@ -1,5 +1,7 @@
 # Godot LSP Tools for pi
 
+Note - this is largely experimental and does not work well at this point
+
 Exposes Godot 4.7's built-in LSP server capabilities as pi tools the LLM can call
 during GDScript code generation. Eliminates hallucinated API usage by returning
 real data from the running engine.
