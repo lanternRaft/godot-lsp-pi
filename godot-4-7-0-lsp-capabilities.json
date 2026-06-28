@@ -1,0 +1,60 @@
+{
+  "id": 1,
+  "jsonrpc": "2.0",
+  "result": {
+    "capabilities": {
+      "codeActionProvider": false,
+      "colorProvider": false,
+      "completionProvider": {
+        "resolveProvider": true,
+        "triggerCharacters": [
+          ".",
+          "$",
+          "'",
+          "\""
+        ]
+      },
+      "declarationProvider": true,
+      "definitionProvider": true,
+      "documentFormattingProvider": false,
+      "documentHighlightProvider": true,
+      "documentLinkProvider": {
+        "resolveProvider": false
+      },
+      "documentOnTypeFormattingProvider": {
+        "firstTriggerCharacter": "",
+        "moreTriggerCharacter": []
+      },
+      "documentRangeFormattingProvider": false,
+      "documentSymbolProvider": true,
+      "executeCommandProvider": {
+        "commands": []
+      },
+      "foldingRangeProvider": false,
+      "hoverProvider": true,
+      "implementationProvider": false,
+      "referencesProvider": true,
+      "renameProvider": {
+        "prepareProvider": true
+      },
+      "signatureHelpProvider": {
+        "triggerCharacters": [
+          ",",
+          "("
+        ]
+      },
+      "textDocumentSync": {
+        "change": 1,
+        "openClose": true,
+        "save": {
+          "includeText": true
+        },
+        "willSave": false,
+        "willSaveWaitUntil": true
+      },
+      "typeDefinitionProvider": false,
+      "workspace": {},
+      "workspaceSymbolProvider": false
+    }
+  }
+}
